@@ -71,6 +71,13 @@ proxy-groups:
       - Final
     icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Apple.png
 
+  - name: GS_LOC
+    type: select
+    proxies:
+      - DIRECT
+      - REJECT
+    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Apple.png
+
   - name: HK_TW
     <<: *Anchor_UT
     filter: *Anchor_HKTW
@@ -375,6 +382,8 @@ rules:
     - DOMAIN-KEYWORD,msftconnecttest.com,Final
     - DOMAIN-KEYWORD,msftncsi.com,Final
     - DOMAIN-KEYWORD,googleapis,Google
+    - DOMAIN,gs-loc.apple.com,GS_LOC
+    - DOMAIN,gs-loc-cn.apple.com,GS_LOC
 
     - RULE-SET,AD,REJECT
     - RULE-SET,EasyList,REJECT
