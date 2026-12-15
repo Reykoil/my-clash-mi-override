@@ -20,6 +20,7 @@ Anchor_OT: &Anchor_OT '(?i)((^|[^a-z])(direct|hk|hkg|hong ?kong|tw|tpe|khh|tsa|t
 Anchor_NOHK: &Anchor_NOHK '(?i)^(?!.*(香港|(?<![a-zA-Z])(hk|hkg)(?![a-zA-Z])|hongkong|hong kong|🇭🇰)).*$'
 Anchor_NOJP: &Anchor_NOJP '(?i)^(?!.*(日本|(?<![a-zA-Z])(jp|nrt|hnd|kix|cts|fuk)(?![a-zA-Z])|japan|tokyo|🇯🇵)).*$'
 Anchor_HKTW: &Anchor_HKTW '(?i)(香港|中国香港|香港特别行政区|(^|[^a-z])(hk|hkg)([^a-z]|$)|hong ?kong|🇭🇰|台湾|台灣|中国台湾|中國台灣|中华民国|中華民國|(^|[^a-z])(tw|tpe|khh|tsa)([^a-z]|$)|taiwan|taipei|🇹🇼)'
+Anchor_NOJPHK: &Anchor_NOJPHK '(?i)^(?!.*(香港|日本|(?<![a-zA-Z])(hk|hkg|jp|nrt|hnd|kix|cts|fuk)(?![a-zA-Z])|hongkong|hong kong|japan|tokyo|🇭🇰|🇯🇵)).*$'
 
 
 proxy-groups:
@@ -29,7 +30,6 @@ proxy-groups:
 
   - name: ALL
     <<: *Anchor_UT
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Food_Pack.png
 
   - name: Google
     <<: *Anchor_FB
@@ -41,7 +41,6 @@ proxy-groups:
   - name: NO_HK
     <<: *Anchor_UT
     filter: *Anchor_NOHK
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Food_Pack.png
 
   - name: Bahamut
     type: select
@@ -58,7 +57,6 @@ proxy-groups:
     proxies:
       - HK_TW
       - Final
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Food_Pack.png
 
   - name: Apple
     type: select
@@ -70,12 +68,14 @@ proxy-groups:
   - name: HK_TW
     <<: *Anchor_UT
     filter: *Anchor_HKTW
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Food_Pack.png
+
+  - name: NO_JPHK
+    <<: *Anchor_UT
+    filter: *Anchor_NOJPHK
 
   - name: NO_JP
     <<: *Anchor_UT
     filter: *Anchor_NOJP
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Food-Delivery/Food_Pack.png
 
   - name: HK
     <<: *Anchor_UT
