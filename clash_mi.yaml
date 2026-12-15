@@ -34,12 +34,13 @@ proxy-groups:
   - name: Google
     <<: *Anchor_FB
     proxies:
+      - NO_JPHK
+      - NO_HK
+      - NO_JP
       - TW
       - SG
       - KR
       - US
-      - NO_HK
-      - NO_JP
       - Final
     icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Google.png
 
