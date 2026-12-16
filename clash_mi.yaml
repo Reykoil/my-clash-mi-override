@@ -34,10 +34,10 @@ proxy-groups:
   - name: Google
     <<: *Anchor_FB
     proxies:
+      - TW
       - NO_JPHK
       - NO_HK
       - NO_JP
-      - TW
       - SG
       - KR
       - US
@@ -71,16 +71,16 @@ proxy-groups:
       - Final
     icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Apple.png
 
+  - name: HK_TW
+    <<: *Anchor_UT
+    filter: *Anchor_HKTW
+
   - name: GS_LOC
     type: select
     proxies:
       - DIRECT
       - REJECT
     icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Apple.png
-
-  - name: HK_TW
-    <<: *Anchor_UT
-    filter: *Anchor_HKTW
 
   - name: NO_JPHK
     <<: *Anchor_UT
