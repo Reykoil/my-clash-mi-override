@@ -46,6 +46,11 @@ proxy-groups:
       - US10
     icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Universal/Final.png
 
+  - name: HK1
+    <<: *Anchor_UT
+    filter: '.*1x HK'
+    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Hong_Kong.png
+
   - name: Google
     <<: *Anchor_FB
     proxies:
@@ -67,6 +72,11 @@ proxy-groups:
       - Final
     icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Google_Suite/Google.png
 
+  - name: TW1
+    <<: *Anchor_UT
+    filter: '.*1x TW'
+    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Taiwan.png
+
   - name: Bahamut
     <<: *Anchor_FB
     proxies:
@@ -78,12 +88,22 @@ proxy-groups:
       - Final
     icon: https://raw.githubusercontent.com/Orz-3/mini/master/Color/Bahamut.png
 
+  - name: JP1
+    <<: *Anchor_UT
+    filter: '.*1x JP'
+    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Japan.png
+
   - name: Apple
     type: select
     proxies:
       - DIRECT
       - Final
     icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Apple.png
+
+  - name: SG1
+    <<: *Anchor_UT
+    filter: '.*1x SG'
+    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Singapore.png
 
   - name: GS_LOC
     type: select
@@ -92,85 +112,65 @@ proxy-groups:
       - REJECT
     icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Social_Media/Apple.png
 
-  - name: HK1
+  - name: US1
     <<: *Anchor_UT
-    filter: '.*1x HK'
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Hong_Kong.png
+    filter: '.*1x US'
+    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/United_States.png
 
   - name: HK2
     <<: *Anchor_UT
     filter: '.*2x HK'
     icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Hong_Kong.png
 
-  - name: TW1
-    <<: *Anchor_UT
-    filter: '.*1x TW'
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Taiwan.png
-
   - name: TW2
     <<: *Anchor_UT
     filter: '.*2x TW'
     icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Taiwan.png
-
-  - name: TW3
-    <<: *Anchor_UT
-    filter: '.*3x TW'
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Taiwan.png
-
-  - name: JP1
-    <<: *Anchor_UT
-    filter: '.*1x JP'
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Japan.png
 
   - name: JP2
     <<: *Anchor_UT
     filter: '.*2x JP'
     icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Japan.png
 
+  - name: TW3
+    <<: *Anchor_UT
+    filter: '.*3x TW'
+    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Taiwan.png
+
   - name: JP3
     <<: *Anchor_UT
     filter: '.*3x JP'
     icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Japan.png
-
-  - name: JP10
-    <<: *Anchor_UT
-    filter: '.*10x JP'
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Japan.png
-
-  - name: SG1
-    <<: *Anchor_UT
-    filter: '.*1x SG'
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Singapore.png
-
-  - name: SG10
-    <<: *Anchor_UT
-    filter: '.*10x SG'
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Singapore.png
-
-  - name: KR5
-    <<: *Anchor_UT
-    filter: '.*5x KR'
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/South_Korea.png
-
-  - name: KR10
-    <<: *Anchor_UT
-    filter: '.*10x KR'
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/South_Korea.png
-
-  - name: US1
-    <<: *Anchor_UT
-    filter: '.*1x US'
-    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/United_States.png
 
   - name: US3
     <<: *Anchor_UT
     filter: '.*3x US'
     icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/United_States.png
 
+  - name: KR5
+    <<: *Anchor_UT
+    filter: '.*5x KR'
+    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/South_Korea.png
+
   - name: US5
     <<: *Anchor_UT
     filter: '.*5x US'
     icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/United_States.png
+
+  - name: JP10
+    <<: *Anchor_UT
+    filter: '.*10x JP'
+    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Japan.png
+
+  - name: SG10
+    <<: *Anchor_UT
+    filter: '.*10x SG'
+    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/Singapore.png
+
+  - name: KR10
+    <<: *Anchor_UT
+    filter: '.*10x KR'
+    icon: https://raw.githubusercontent.com/Semporia/Hand-Painted-icon/master/Rectangular/South_Korea.png
 
   - name: US10
     <<: *Anchor_UT
